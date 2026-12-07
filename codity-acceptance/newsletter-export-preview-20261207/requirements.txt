@@ -1,0 +1,2 @@
+# Historical package version for dependency scanning only.
+setuptools==78.1.0
